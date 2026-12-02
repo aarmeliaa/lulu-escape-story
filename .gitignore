@@ -5,3 +5,5 @@ Saved/
 .vscode/
 .vs/
 *.sln
+.mcp.json
+Docs/
